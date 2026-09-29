@@ -5,8 +5,8 @@ export const SITE = {
   title: "Atal Bihari Rawat | Web Developer Jaipur, WordPress & Full Stack Developer",
   description:
     "Atal Bihari Rawat is a Full-Stack Web Developer, WordPress Expert and SEO Specialist in Jaipur, Rajasthan. Custom WordPress, Next.js, React and TypeScript development, plus free online tools.",
-  email: process.env.NEXT_PUBLIC_EMAIL ?? "hello@atalrawat.in",
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "919999999999",
+  email: process.env.NEXT_PUBLIC_EMAIL ?? "atalrawat.work@gmail.com",
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "919782702423",
   github: process.env.NEXT_PUBLIC_GITHUB ?? "",
   sameAs: ["https://goviira.com", "https://fitbyatal.in"],
   keywords: [
