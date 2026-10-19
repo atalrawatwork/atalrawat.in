@@ -14,6 +14,7 @@ interface Project {
 const PROJECTS: readonly Project[] = [
   { id: "goviira", icon: "🛍️", name: "Goviira", blurb: "WordPress e-commerce store with payments and order workflows.", url: "https://goviira.com", display: "goviira.com" },
   { id: "fitbyatal", icon: "💪", name: "FitByAtal", blurb: "Fitness platform built on WordPress.", url: "https://fitbyatal.in", display: "fitbyatal.in" },
+  
   { id: "atalrawat", icon: "🛠️", name: "AtalRawat.in", blurb: "Lightweight online tools built with Next.js and TypeScript.", url: "/tools", display: "atalrawat.in/tools" },
 ] as const;
 

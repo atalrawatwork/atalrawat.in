@@ -21,7 +21,7 @@ export default function HeroPhoto({ src }: Props) {
           />
         ) : (
           <div className="grid aspect-[5/6] w-full place-items-center rounded-[10px] bg-primary-tint text-7xl font-extrabold text-primary">
-            AR
+            gsd
           </div>
         )}
       </div>

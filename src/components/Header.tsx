@@ -14,7 +14,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur">
       <div className="container-x flex min-h-[72px] items-center justify-between gap-6">
         <Link href="/" className="text-2xl font-extrabold text-gray-900" aria-label="Atal Rawat home">
-          Atal<span className="text-primary">Rawat</span>
+          AtalRawat<span className="text-primary">.in</span>
         </Link>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-6 md:flex">
