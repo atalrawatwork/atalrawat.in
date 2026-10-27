@@ -7,6 +7,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
+//google analytics
+import { GoogleAnalytics } from '@next/third-parties/google';
+
 
 // Handwritten accent font, used sparingly for the hand-made feel.
 const hand = Caveat({ subsets: ["latin"], weight: ["500", "700"], display: "swap", variable: "--font-hand" });
@@ -91,6 +94,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             crossOrigin="anonymous"
           />
         ) : null}
+//google analytics
+        <GoogleAnalytics gaId="G-LKCYG3LK5K" />
+
       </body>
     </html>
   );
