@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Caveat } from "next/font/google";
-import Script from "next/script";
 import type { ReactNode } from "react";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -9,6 +8,9 @@ import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
 //google analytics
 import { GoogleAnalytics } from '@next/third-parties/google';
+//ms clearity
+import Script from 'next/script';
+
 
 
 // Handwritten accent font, used sparingly for the hand-made feel.
@@ -94,10 +96,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             crossOrigin="anonymous"
           />
         ) : null}
-//google analytics
-        <GoogleAnalytics gaId="G-LKCYG3LK5K" />
+
+       <Script id="microsoft-clarity" strategy="afterInteractive">
+          {`window.clarity=window.clarity||function(){(clarity.q=clarity.q||[]).push(arguments)};
+          const t=document.createElement("script");t.async=1;t.src="https://clarity.ms";
+          document.head.appendChild(t);`}
+        </Script>
 
       </body>
+      //google analytics
+        <GoogleAnalytics gaId="G-LKCYG3LK5K" />
     </html>
   );
 }
